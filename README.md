@@ -48,3 +48,21 @@ not the fastest WebSocket library in the world at the moment of writing this not
 We are aware of changes that both `tungstenite` and `tokio-tungstenite` require in order to make it on-par with slightly more performant libraries like `fastwebsockets`. In the course of past years we have merged several performance improvements submitted by the awesome community of Rust users who helped to improve the library! The more recent versions of `tokio-tungstenite` (`> 0.26.2`) are more performant and should be more on-par with `fastwebsockets`.
 
 For a quick summary of the pending performance problems/improvements, see [the comment](https://github.com/snapview/tungstenite-rs/issues/352#issuecomment-1537488614).
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY WebSocket transport / proxy integration sector mapping: **UNMAPPED** — no authoritative component-specific CY sector page was verified.
+- Remediation owner: SYMBIOTYC CY platform documentation
+- Remediation: document the SYMBIOTYC proxy-support delta and identify its canonical sector page before marking this repository compliant.
+- Upstream library documentation: [tokio-tungstenite upstream](https://github.com/snapview/tokio-tungstenite)
+
+### Ownership
+- SYMBIOTYC-specific WebSocket transport changes: this repository
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Related CY integrations: SYMBIOTYC CY platform repositories
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
